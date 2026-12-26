@@ -1,0 +1,37 @@
+{
+  "id": "io.github.agenttest.galleryorg",
+  "version": "0.1.0",
+  "license": "MIT",
+  "musaApi": "0.147.0",
+  "name": "agent-test galleryorg",
+  "description": "Package management check fixture (agent-test).",
+  "entries": {
+    "host": "src/host.mjs",
+    "hostFiles": [
+      "src/host.mjs"
+    ],
+    "setup": {
+      "api": "musa.setup@1",
+      "files": [
+        "musa.ext.json",
+        "src/host.mjs"
+      ]
+    }
+  },
+  "contributes": {
+    "commands": [
+      {
+        "id": "ext.io.github.agenttest.galleryorg.hello",
+        "title": "Say which version runs",
+        "lane": "interactive",
+        "sideEffect": "query",
+        "docs": "Answers {text}: the version text of the running code.",
+        "requiredReads": [],
+        "schema": {
+          "type": "object",
+          "additionalProperties": false
+        }
+      }
+    ]
+  }
+}

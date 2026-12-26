@@ -1,0 +1,13 @@
+{
+  "schema": "musa.edit-export",
+  "schemaVersion": 1,
+  "name": "My edit",
+  "members": [
+    {
+      "id": "io.github.agenttest.galleryorg",
+      "defaultEnabled": true
+    }
+  ],
+  "base": [],
+  "below": []
+}
