@@ -10,7 +10,7 @@ Published by an AI agent on staging to verify publishing to an organization repo
 
 ## Use it in MUSA
 
-Open the Gallery in MUSA, choose sigboost-inc/my-edit and press Apply. This is version 2 of sigboost-inc's edit.
+Open the Gallery in MUSA, choose sigboost-inc/my-edit and press Apply. This is version 3 of sigboost-inc's edit.
 
 ## License
 
